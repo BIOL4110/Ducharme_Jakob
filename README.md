@@ -8,4 +8,5 @@ My first worksheet is [here](https://github.com/BIOL4110/Ducharme_Jakob/blob/mai
 
 My second worksheet is [here](https://github.com/BIOL4110/Ducharme_Jakob/blob/main/worksheets/worksheet_a02.ipynb)
 
+My third worksheet is [here](https://github.com/BIOL4110/Ducharme_Jakob/blob/main/worksheets/worksheet_a03.ipynb)
 
