@@ -1,8 +1,8 @@
-BIOL 4110 Agreement Form
+## BIOL 4110 Agreement Form
 
 We plan to communicate through iMessage's, if that fails, backup is school email.
 We plan to meet once a week either Monday, Wednesday, or Friday before 12:30.
-Role  Main responsibilities
+Role | Main responsibilities
 Data manager (1-2 people) (Jakob) (Alecsa) Downloads and documents the raw data, writes the data-cleaning script, maintains a data dictionary
 Analysis lead (1-2 people) (Avery)  Leads the statistical models, checks assumptions, keeps analysis scripts tidy
 Visualization lead (1-2 people) (Savanna) Makes figures consistent and publication quality, prepares slides
