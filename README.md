@@ -13,3 +13,5 @@ My third worksheet is [here](https://github.com/BIOL4110/Ducharme_Jakob/blob/mai
 My fourth worksheet is [here](https://github.com/BIOL4110/Ducharme_Jakob/blob/main/worksheets/worksheet_a04.ipynb)
 
 My fifth worksheet is [here](https://github.com/BIOL4110/Ducharme_Jakob/blob/main/worksheets/worksheet_a05.ipynb)
+
+My self reflection can be found [here](https://github.com/BIOL4110/Ducharme_Jakob/blob/main/SelfReflection.md)
