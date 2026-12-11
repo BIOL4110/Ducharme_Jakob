@@ -16,7 +16,7 @@ gap_longer <- gap_wider |>
                names_to = "country",
                values_to = "lifeExp")
 ```
-This code snippet transforms the dataset from long format to wide format, giving each country its own column for life expectancy, and then converts it back to long format.
+This code snippet transforms the dataset from long format to wide format, creating a column for life expentancy for each country, and then converts it back to long format.
 
 As I am writing this, I would say I am more familiar with coding through the progression of this project and I think my tenacity and curiosity have helped my development. My previous limited experiences working with code did not deter me from the errors which filled my console. Although at times these errors left me frustrated and uneasy, these mistakes were essential for the development of my coding abilities and confidence. 
 
